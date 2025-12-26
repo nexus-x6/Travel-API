@@ -96,9 +96,3 @@ Make sure to set the following environment variables:
 ## Contributing
 
 Contributions are welcome! Please feel free to open issues or submit pull requests.
-
-## License
-
-This project is licensed under the GPL-3.0 License.
-
-Copyright 2023, Max Base
